@@ -19,7 +19,7 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ### Screenshot
 
-<img src="https://raw.githubusercontent.com/mikechristopher/100daysofcode/refs/heads/gh-pages/_images/newspaper.png" alt="Front End Mentor QR Component Challenge" height="500"/>
+<img src="https://raw.githubusercontent.com/mikechristopher/100daysofcode/refs/heads/gh-pages/_images/FEMQR.png" alt="Front End Mentor QR Component Challenge" height="500"/>
 
 
 ### Links
