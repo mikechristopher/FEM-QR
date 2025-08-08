@@ -13,7 +13,6 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
   - [Continued development](#continued-development)
 - [Author](#author)
 
-**Note: Delete this note and update the table of contents based on what sections you keep.**
 
 ## Overview
 
@@ -25,7 +24,7 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 ### Links
 
 - Solution URL: [Github Repo](https://github.com/mikechristopher/FEM-QR)
-- Live Site URL: [No Live Site Currently](https://your-live-site-url.com)
+- Live Site URL: [Github Pages - QR](https://mikechristopher.github.io/FEM-QR/)
 
 ## My process
 - Reviewed the Style Guide first of all however it was rather vague in some areas but useful starting point
